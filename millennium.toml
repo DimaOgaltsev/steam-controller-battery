@@ -1,0 +1,17 @@
+[plugin]
+id = "controller-battery-header"
+name = "Controller Battery"
+version = "1.0.0"
+author = "Dmitrii Ogaltsev"
+description = "Shows wireless gamepad battery levels in the desktop Steam top bar, like Big Picture does."
+
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+# auto = find the installed Millennium and put the plugin straight into it
+output_path = "auto"

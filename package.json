@@ -1,0 +1,14 @@
+{
+  "name": "controller-battery-header",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "starlight watch",
+    "build": "starlight pack",
+    "prepare": "starlight lsp"
+  },
+  "devDependencies": {
+    "@steambrew/starlight": "^1.1.3",
+    "@types/react": "19.1.1"
+  }
+}
